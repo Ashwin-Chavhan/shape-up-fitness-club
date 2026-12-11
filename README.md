@@ -67,26 +67,23 @@ The platform focuses on a luxury visual identity, smooth interactions, accessibi
 
 ## 🖼️ Preview
 
-> [!NOTE]
-> Replace the placeholders below with real captures of the implemented website and store them in `docs/screenshots/`.
-
 ### Public Website
 
-|                  Homepage                  |                About                 |
-| :----------------------------------------: | :----------------------------------: |
-| ![Homepage](docs/screenshots/homepage.png) | ![About](docs/screenshots/about.png) |
+|                                  Homepage                                  |                                  About                                  |
+| :------------------------------------------------------------------------: | :---------------------------------------------------------------------: |
+| ![Homepage](/src/assets/screenshorts/Screenshot%202026-12-11%20141008.png) | ![About](/src/assets/screenshorts/Screenshot%202026-12-11%20141026.png) |
 
-|                  Programs                  |                  Trainers                  |
-| :----------------------------------------: | :----------------------------------------: |
-| ![Programs](docs/screenshots/programs.png) | ![Trainers](docs/screenshots/trainers.png) |
+|                                  Programs                                  |                                  Trainers                                  |
+| :------------------------------------------------------------------------: | :------------------------------------------------------------------------: |
+| ![Programs](/src/assets/screenshorts/Screenshot%202026-12-11%20141057.png) | ![Trainers](/src/assets/screenshorts/Screenshot%202026-12-11%20141113.png) |
 
-|                 Pricing                  |                 Gallery                  |
-| :--------------------------------------: | :--------------------------------------: |
-| ![Pricing](docs/screenshots/pricing.png) | ![Gallery](docs/screenshots/gallery.png) |
+|                                  Pricing                                  |                                  Gallery                                  |
+| :-----------------------------------------------------------------------: | :-----------------------------------------------------------------------: |
+| ![Pricing](/src/assets/screenshorts/Screenshot%202026-12-11%20141130.png) | ![Gallery](/src/assets/screenshorts/Screenshot%202026-12-11%20141852.png) |
 
 ### Administration Dashboard
 
-![Admin Dashboard](docs/screenshots/admin-dashboard.png)
+![Admin Dashboard](/src/assets/screenshorts/Screenshot%202026-12-11%20142002.png)
 
 ---
 
