@@ -1,0 +1,26 @@
+
+-- Fix search_path on tg_set_updated_at
+CREATE OR REPLACE FUNCTION public.tg_set_updated_at()
+RETURNS TRIGGER
+LANGUAGE plpgsql
+SET search_path = public
+AS $$ BEGIN NEW.updated_at = now(); RETURN NEW; END; $$;
+
+-- Lock down SECURITY DEFINER functions
+REVOKE ALL ON FUNCTION public.has_role(UUID, public.app_role) FROM PUBLIC, anon;
+GRANT EXECUTE ON FUNCTION public.has_role(UUID, public.app_role) TO authenticated, service_role;
+
+REVOKE ALL ON FUNCTION public.handle_new_user() FROM PUBLIC, anon, authenticated;
+GRANT EXECUTE ON FUNCTION public.handle_new_user() TO service_role;
+
+-- Replace the permissive contact insert policy with a validated one
+DROP POLICY IF EXISTS "Anyone can submit contact" ON public.contact_messages;
+CREATE POLICY "Anyone can submit contact"
+  ON public.contact_messages FOR INSERT
+  WITH CHECK (
+    char_length(name)    BETWEEN 1 AND 120 AND
+    char_length(email)   BETWEEN 3 AND 254 AND
+    char_length(message) BETWEEN 1 AND 4000 AND
+    (phone   IS NULL OR char_length(phone)   <= 40) AND
+    (subject IS NULL OR char_length(subject) <= 200)
+  );
