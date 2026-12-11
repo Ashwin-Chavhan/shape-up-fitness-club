@@ -17,7 +17,7 @@ _Train Hard. Stay Strong. Live Better._
 
 <br />
 
-[**🌐 Live Website**](YOUR_LIVE_WEBSITE_URL) &nbsp;•&nbsp; [**📂 Source Code**](YOUR_GITHUB_REPOSITORY_URL) &nbsp;•&nbsp; [**🔐 Admin Login**](YOUR_ADMIN_LOGIN_URL)
+[**🌐 Live Website**](https://shape-up-fitness-club.vercel.app) &nbsp;•&nbsp; [**📂 Source Code**](https://github.com/Ashwin-Chavhan/shape-up-fitness-club.git) &nbsp;•&nbsp; [**🔐 Admin Login**](https://shape-up-fitness-club.vercel.app/auth)
 
 </div>
 
@@ -86,6 +86,8 @@ The platform focuses on a luxury visual identity, smooth interactions, accessibi
 ![Admin Dashboard](/src/assets/screenshorts/Screenshot%202026-12-11%20142002.png)
 
 ---
+
+git add README.md
 
 ## 🚀 Core Features
 
@@ -257,7 +259,7 @@ shape-up-fitness/
 **1. Clone the repository**
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone https://github.com/Ashwin-Chavhan/shape-up-fitness-club.git
 ```
 
 **2. Navigate to the project**
@@ -476,11 +478,11 @@ This project is distributed under the license specified in the repository.
 
 **Shape Up Fitness Club** — Premium Fitness Website & Management Platform
 
-|                |                                                    |
-| :------------- | :------------------------------------------------- |
-| 🐙 **GitHub**  | [YOUR_GITHUB_PROFILE_URL](YOUR_GITHUB_PROFILE_URL) |
-| 🌐 **Website** | [YOUR_LIVE_WEBSITE_URL](YOUR_LIVE_WEBSITE_URL)     |
-| ✉️ **Email**   | YOUR_CONTACT_EMAIL                                 |
+|                |                                                                    |
+| :------------- | :----------------------------------------------------------------- |
+| 🐙 **GitHub**  | [https://github.com/Ashwin-Chavhan](YOUR_GITHUB_PROFILE_URL)       |
+| 🌐 **Website** | [https://portfolio-website-io.netlify.app/](YOUR_LIVE_WEBSITE_URL) |
+| ✉️ **Email**   | ashwinc763@gmail.com                                               |
 
 <br />
 
